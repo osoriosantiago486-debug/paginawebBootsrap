@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página con Materialize</title>
+
+    <!-- CDN de Materialize -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-wrapper teal">
+            <a href="#" class="brand-logo center">Mi Página Materialize</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+
+            <!-- TARJETA 1 -->
+            <div class="col s12 m6 l3">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/200/150">
+                    </div>
+                    <div class="card-content">
+                        <p>Tarjeta 1 con Materialize.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA 2 -->
+            <div class="col s12 m6 l3">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/201/150">
+                    </div>
+                    <div class="card-content">
+                        <p>Tarjeta 2 con Materialize.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="col s12 m6 l3">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/202/150">
+                    </div>
+                    <div class="card-content">
+                        <p>Tarjeta 3 con Materialize.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA 4 -->
+            <div class="col s12 m6 l3">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/203/150">
+                    </div>
+                    <div class="card-content">
+                        <p>Tarjeta 4 con Materialize.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTÓN CON EFECTO WAVES -->
+        <div class="center-align">
+            <a class="waves-effect waves-light btn teal" onclick="M.toast({html: '¡Hola desde Materialize!'})">
+                Botón Waves
+            </a>
+        </div>
+    </div>
+
+    <!-- Script de Materialize -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+
+</html>
